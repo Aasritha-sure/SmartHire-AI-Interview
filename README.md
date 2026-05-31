@@ -53,7 +53,12 @@ SmartHireAI is a full-stack, AI-driven platform that mimics real interviews usin
 Clone and run locally:
 
 ```bash
-git clone https://github.com/Aasritha-sure/SmartHire-AI-Interview.git
+git clone htthttps://github.com/Aasritha-sure/SmartHire-AI-Interview.git
 cd SmartHireAI
 npm install
 npm run dev
+```
+
+##  🚀  Live Link
+ 
+vercel link: https://smarthire-ai-interview.vercel.app/
